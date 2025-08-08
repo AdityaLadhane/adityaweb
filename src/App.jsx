@@ -1,5 +1,6 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import ScrollToTop from './components/ScrollToTop';
 import Header from './components/common/Header';
 import Footer from './components/common/Footer';
 import Landing from './pages/Landing';
@@ -13,6 +14,9 @@ import Contact from './pages/Contact';
 function App() {
   return (
     <Router>
+      {/* Add ScrollToTop component here - inside Router, before everything else */}
+      <ScrollToTop />
+      
       <div className="min-h-screen">
         <Header />
         <main>
